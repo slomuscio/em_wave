@@ -1,0 +1,7 @@
+folder: em_wave
+
+build:
+  - []
+
+run:
+  - [512, 1000, 16, 16]
